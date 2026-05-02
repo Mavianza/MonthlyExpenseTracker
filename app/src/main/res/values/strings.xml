@@ -1,3 +1,87 @@
 <resources>
     <string name="app_name">MonthlyExpenseTracker</string>
+
+    <!-- Common -->
+    <string name="back_arrow">←</string>
+    <string name="rupiah_symbol">Rp</string>
+    <string name="rupiah_zero">Rp 0</string>
+    <string name="zero">0</string>
+    <string name="hyphen">-</string>
+    <string name="category_makanan">Makanan</string>
+    <string name="category_transportasi">Transportasi</string>
+    <string name="category_pendidikan">Pendidikan</string>
+    <string name="category_hiburan">Hiburan</string>
+    <string name="category_kesehatan">Kesehatan</string>
+    <string name="category_lainnya">Lainnya</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dasbor Statistik</string>
+    <string name="dashboard_subtitle">Ringkasan keuangan bulan ini</string>
+    <string name="total_expense">Total Pengeluaran</string>
+    <string name="total_expense_caption">Akumulasi seluruh pengeluaran</string>
+    <string name="daily_average">Rata-rata Harian</string>
+    <string name="daily_average_caption">Per hari pada bulan berjalan</string>
+    <string name="highest_expense">Pengeluaran Terbesar</string>
+    <string name="no_category">Belum ada kategori</string>
+    <string name="expense_by_category">PENGELUARAN PER KATEGORI</string>
+    <string name="no_expense">Belum ada pengeluaran</string>
+    <string name="no_category_data">Belum ada data kategori</string>
+    <string name="percentage_format">%1$d%%</string>
+
+    <!-- Home / Main -->
+    <string name="greeting_morning">Selamat Pagi</string>
+    <string name="user_name_default">Mahasiswa Hebat</string>
+    <string name="total_expense_month_title">TOTAL PENGELUARAN BULAN INI</string>
+    <string name="this_month">Bulan ini</string>
+    <string name="total_transactions">Total Transaksi</string>
+    <string name="transaction_count_format">%1$d transaksi</string>
+    <string name="quick_action_title">AKSI CEPAT</string>
+    <string name="btn_add">Tambah</string>
+    <string name="btn_history">Riwayat</string>
+    <string name="btn_report">Laporan</string>
+    <string name="latest_transaction_title">TRANSAKSI TERBARU</string>
+    <string name="see_all">Lihat Semua</string>
+    <string name="no_transaction">Belum ada transaksi</string>
+    <string name="add_expense_instruction">Tambahkan data pengeluaran</string>
+    <string name="history_will_appear_here">Riwayat akan muncul di sini</string>
+    <string name="transactions">Transaksi</string>
+    <string name="days_left">Hari Tersisa</string>
+    <string name="no_other_transaction">Belum ada transaksi lain</string>
+    <string name="add_next_data">Tambahkan data berikutnya</string>
+    <string name="expense_info_format">%1$s · %2$s</string>
+
+    <!-- Expense List -->
+    <string name="history_title">Riwayat Pengeluaran</string>
+    <string name="history_subtitle">Semua catatan pengeluaran</string>
+    <string name="transaction_amount_label">Jumlah Transaksi</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_week">Minggu Ini</string>
+    <string name="filter_month">Bulan Ini</string>
+    <string name="no_data_expense">Belum ada data pengeluaran</string>
+
+    <!-- Input Expense -->
+    <string name="add_expense_title">Tambah Pengeluaran</string>
+    <string name="add_expense_subtitle">Catat pengeluaranmu dengan mudah</string>
+    <string name="amount_label">JUMLAH PENGELUARAN</string>
+    <string name="expense_name_label">NAMA PENGELUARAN</string>
+    <string name="expense_name_hint">Contoh: Makan Siang Nasi Goreng</string>
+    <string name="category_label">KATEGORI</string>
+    <string name="date_label">TANGGAL</string>
+    <string name="note_label">CATATAN (Opsional)</string>
+    <string name="note_hint">Tambahkan catatan tambahan&#8230;</string>
+    <string name="btn_save_expense">Simpan Pengeluaran</string>
+    <string name="error_empty_title">Nama pengeluaran tidak boleh kosong</string>
+    <string name="error_empty_amount">Nominal tidak boleh kosong</string>
+    <string name="error_invalid_amount">Nominal harus lebih dari 0</string>
+    <string name="error_invalid_amount_toast">Nominal harus berupa angka lebih dari 0</string>
+    <string name="error_empty_date">Tanggal tidak boleh kosong</string>
+    <string name="success_save">Data berhasil disimpan</string>
+    <string name="failed_save">Data gagal disimpan</string>
+
+    <!-- Item Expense -->
+    <string name="default_expense_title">Makan Siang</string>
+    <string name="default_date">01-May-2026</string>
+    <string name="default_note">Catatan pengeluaran</string>
+    <string name="minus_rupiah_format">-%1$s</string>
+    <string name="no_note">Tidak ada catatan</string>
 </resources>

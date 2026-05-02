@@ -14,4 +14,24 @@
 
     <color name="finance_white">#FFFFFF</color>
     <color name="finance_teal">#0F766E</color>
+
+    <color name="home_bg">#F4F5FA</color>
+    <color name="home_purple_start">#7C3AED</color>
+    <color name="home_purple_end">#4338CA</color>
+    <color name="home_text_dark">#111827</color>
+    <color name="home_text_muted">#7C8494</color>
+    <color name="home_red">#EF4444</color>
+    <color name="home_teal">#0F9FAE</color>
+    <color name="home_teal_soft">#E9FEFF</color>
+    <color name="home_orange">#F59E0B</color>
+    <color name="home_blue">#3B82F6</color>
+
+    <color name="input_bg">#F4F5FA</color>
+    <color name="input_field_bg">#FFFFFF</color>
+    <color name="input_text_dark">#111827</color>
+    <color name="input_text_muted">#8A91A3</color>
+    <color name="input_orange">#F59E0B</color>
+    <color name="input_purple">#7C3AED</color>
+    <color name="input_purple_dark">#4338CA</color>
+    <color name="input_border">#E5E7EB</color>
 </resources>

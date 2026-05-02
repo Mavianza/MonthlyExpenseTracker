@@ -156,4 +156,32 @@ class ExpenseDatabaseHelper(context: Context) :
 
         return categoryMap
     }
+
+    fun getLatestExpenses(limit: Int): List<Expense> {
+        val expenseList = mutableListOf<Expense>()
+        val db = readableDatabase
+
+        val query = "SELECT * FROM $TABLE_EXPENSE ORDER BY $COLUMN_ID DESC LIMIT ?"
+        val cursor = db.rawQuery(query, arrayOf(limit.toString()))
+
+        if (cursor.moveToFirst()) {
+            do {
+                val expense = Expense(
+                    id = cursor.getInt(cursor.getColumnIndexOrThrow(COLUMN_ID)),
+                    title = cursor.getString(cursor.getColumnIndexOrThrow(COLUMN_TITLE)),
+                    category = cursor.getString(cursor.getColumnIndexOrThrow(COLUMN_CATEGORY)),
+                    amount = cursor.getLong(cursor.getColumnIndexOrThrow(COLUMN_AMOUNT)),
+                    date = cursor.getString(cursor.getColumnIndexOrThrow(COLUMN_DATE)),
+                    note = cursor.getString(cursor.getColumnIndexOrThrow(COLUMN_NOTE))
+                )
+
+                expenseList.add(expense)
+            } while (cursor.moveToNext())
+        }
+
+        cursor.close()
+        db.close()
+
+        return expenseList
+    }
 }

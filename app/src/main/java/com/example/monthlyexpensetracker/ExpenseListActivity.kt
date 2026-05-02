@@ -7,6 +7,8 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import com.example.monthlyexpensetracker.adapter.ExpenseAdapter
 import com.example.monthlyexpensetracker.data.ExpenseDatabaseHelper
 import com.example.monthlyexpensetracker.databinding.ActivityExpenseListBinding
+import java.text.NumberFormat
+import java.util.Locale
 
 class ExpenseListActivity : AppCompatActivity() {
 
@@ -21,7 +23,23 @@ class ExpenseListActivity : AppCompatActivity() {
 
         databaseHelper = ExpenseDatabaseHelper(this)
 
+        setupActions()
+        loadSummary()
         setupRecyclerView()
+    }
+
+    private fun setupActions() {
+        binding.btnBack.setOnClickListener {
+            finish()
+        }
+    }
+
+    private fun loadSummary() {
+        val totalAmount = databaseHelper.getTotalAmount()
+        val transactionCount = databaseHelper.getExpenseCount()
+
+        binding.tvListTotal.text = formatRupiah(totalAmount)
+        binding.tvListCount.text = transactionCount.toString()
     }
 
     private fun setupRecyclerView() {
@@ -37,5 +55,11 @@ class ExpenseListActivity : AppCompatActivity() {
             binding.rvExpenses.layoutManager = LinearLayoutManager(this)
             binding.rvExpenses.adapter = ExpenseAdapter(expenseList)
         }
+    }
+
+    private fun formatRupiah(amount: Long): String {
+        val localeId = Locale("in", "ID")
+        val formatter = NumberFormat.getCurrencyInstance(localeId)
+        return formatter.format(amount)
     }
 }
